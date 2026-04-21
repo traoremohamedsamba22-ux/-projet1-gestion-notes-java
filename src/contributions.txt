@@ -1,0 +1,9 @@
+Mohamed Samba Traoré :
+- Conception du projet Java
+- Création des classes (Etudiant, GestionNotes, LectureCSV, SauvegardeCSV)
+- Implémentation de la lecture CSV
+- Calcul des moyennes des étudiants
+- Tri des étudiants par moyenne
+- Sauvegarde des résultats dans un fichier CSV
+- Création du menu interactif
+- Mise en place du dépôt GitHub
